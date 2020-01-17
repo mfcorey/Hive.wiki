@@ -5,8 +5,10 @@
 This can be used to determine if a user's inbox items are getting forwarded unknowingly. 
 >Get-Mailbox -Identity tjamison@whatever.org |Format-List ForwardingSMTPAddress,DelivertoMailboxforward
 ### Turn off Mailbox forwarding and remove mailbox address
->$Mailbox = 'travelexpense@coke-bsna.com'
+>$Mailbox = 'travelexpense@somewhere.com'
+
 >Set-Mailbox -Identity $mailbox -DeliverToMailboxAndForward $false
+
 >Set-Mailbox -Identity $mailbox -ForwardingSMTPAddress $null
 # MSOL
 ### Connect to MSOL
