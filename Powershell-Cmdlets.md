@@ -11,8 +11,8 @@ _This can be used to determine if a user's inbox items are getting forwarded unk
 
 >Set-Mailbox -Identity $mailbox -ForwardingSMTPAddress $null
 ### Add Mailbox Permission
-_This provides mailbox access for an end user without giving them access to send as that mailbox. _
-_This will add a shared mailbox directly to a user's local Outlook data file._ 
+_This provides mailbox access for an end user without giving them access to send as that mailbox.
+This will add a shared mailbox directly to a user's local Outlook data file._ 
 
 # MSOL
 ### Connect to MSOL
