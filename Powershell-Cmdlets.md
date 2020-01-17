@@ -13,6 +13,8 @@ _This can be used to determine if a user's inbox items are getting forwarded unk
 ### Add Mailbox Permission
 _This provides mailbox access for an end user without giving them access to send as that mailbox.
 This will add a shared mailbox directly to a user's local Outlook data file._ 
+### Get Inbox Rules
+>Get-inboxrule -mailbox user@email.com
 
 # MSOL
 ### Connect to MSOL
