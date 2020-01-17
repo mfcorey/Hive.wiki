@@ -20,7 +20,8 @@ This will add a shared mailbox directly to a user's local Outlook data file._
 ### Add to device admins
 > Add-MsolRoleMember -RoleName "device administrators" -RoleMemberEmailAddress jzanjani@someone.com
 ### Account Fix inmutableID between AD - Azure
-Import-module ActiveDirectory
+>Import-module ActiveDirectory
+
 >Connect-MsolService
 
 >Set-MsolUser -UserPrincipalName RREDD@whoever.COM -ImmutableId ([System.Convert]::ToBase64String((Get-ADUser -Filter "UserPrincipalName -eq 'HL003036@ad.something.com'").ObjectGUID.ToByteArray()))
