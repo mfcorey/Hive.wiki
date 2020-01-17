@@ -17,9 +17,10 @@ This can be used to determine if a user's inbox items are getting forwarded unkn
 > Add-MsolRoleMember -RoleName "device administrators" -RoleMemberEmailAddress jzanjani@someone.com
 ### Account Fix inmutableID between AD - Azure
 Import-module ActiveDirectory
-Connect-MsolService
-Set-MsolUser -UserPrincipalName RREDD@whoever.COM -ImmutableId ([System.Convert]::ToBase64String((Get-ADUser -Filter "UserPrincipalName -eq 'HL003036@ad.something.com'").ObjectGUID.ToByteArray()))
-    
+>Connect-MsolService
+
+>Set-MsolUser -UserPrincipalName RREDD@whoever.COM -ImmutableId ([System.Convert]::ToBase64String((Get-ADUser -Filter "UserPrincipalName -eq 'HL003036@ad.something.com'").ObjectGUID.ToByteArray()))
+  
     
   
   
