@@ -2,7 +2,7 @@
 ### Connect to EO
 > connect-exopssession
 ### Get Forwarding Address for mailbox
-This can be used to determine if a user's inbox items are getting forwarded unknowingly. 
+_This can be used to determine if a user's inbox items are getting forwarded unknowingly._ 
 >Get-Mailbox -Identity tjamison@whatever.org |Format-List ForwardingSMTPAddress,DelivertoMailboxforward
 ### Turn off Mailbox forwarding and remove mailbox address
 >$Mailbox = 'travelexpense@somewhere.com'
@@ -10,6 +10,10 @@ This can be used to determine if a user's inbox items are getting forwarded unkn
 >Set-Mailbox -Identity $mailbox -DeliverToMailboxAndForward $false
 
 >Set-Mailbox -Identity $mailbox -ForwardingSMTPAddress $null
+### Add Mailbox Permission
+_This provides mailbox access for an end user without giving them access to send as that mailbox. _
+_This will add a shared mailbox directly to a user's local Outlook data file._ 
+
 # MSOL
 ### Connect to MSOL
 > Connect-MsolService
